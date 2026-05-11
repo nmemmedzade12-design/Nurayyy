@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="stylestep2.css">
+</head>
+<body>
+
+    <div class="top-sidebar">
+        <div class="step-numbers">
+            <div class="num">1</div>
+            <div class="num active">2</div>
+            <div class="num">3</div>
+            <div class="num">4</div>
+        </div>
+        
+        <div class="wave-shape"></div>
+        <div class="circle-shape"></div>
+        <div class="orange-shape"></div>
+    </div>
+
+    <div class="form-card">
+        <h1>Select your plan</h1>
+        <p>You have the option of monthly or yearly billing.</p>
+
+        <div class="plan active">
+            <img src="https://raw.githubusercontent.com/tusharshahi/multistep-form/main/assets/images/icon-arcade.svg">
+            <div class="info"><h3>Arcade</h3><p>$9/mo</p></div>
+        </div>
+
+        <div class="plan">
+            <img src="https://raw.githubusercontent.com/tusharshahi/multistep-form/main/assets/images/icon-advanced.svg">
+            <div class="info"><h3>Advanced</h3><p>$12/mo</p></div>
+        </div>
+
+        <div class="plan">
+            <img src="https://raw.githubusercontent.com/tusharshahi/multistep-form/main/assets/images/icon-pro.svg">
+            <div class="info"><h3>Pro</h3><p>$15/mo</p></div>
+        </div>
+        <div class="toggle-container">
+    <span class="monthly-label active">Monthly</span>
+    <label class="switch">
+        <input type="checkbox" id="billing-toggle">
+        <span class="slider round"></span>
+    </label>
+    <span class="yearly-label">Yearly</span>
+    <a href="step-3.html" style="text-decoration: none;">
+                        <button class="next-btn" type="button">Next Step</button>
+                    </a>
+</div>
+
+</body>
+</html>

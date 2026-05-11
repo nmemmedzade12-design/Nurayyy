@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-step Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <aside class="sidebar">
+            <div class="wave-shape"></div>
+            <div class="circle-shape"></div>
+            <div class="red-wave"></div>
+            <div class="dots-shape"></div>
+            <div class="step"><div class="num active">1</div><span>STEP 1</span></div>
+            <div class="step"><div class="num">2</div><span>STEP 2</span></div>
+            <div class="step"><div class="num">3</div><span>STEP 3</span></div>
+            <div class="step"><div class="num">4</div><span>STEP 4</span></div>
+
+            <div class="circle-shape"></div>
+            <div class="wave-shape"></div>
+        </aside>
+
+        <section class="form-box">
+            <h1>Personal info</h1>
+            <p>Please provide your name, email address, and phone number.</p>
+
+            <form>
+                <label>Name</label>
+                <input type="text" placeholder="e.g. Stephen King" required>
+
+                <label>Email Address</label>
+                <input type="email" placeholder="e.g. stephenking@lorem.com" required>
+
+                <label>Phone Number</label>
+                <input type="tel" placeholder="e.g. +1 234 567 890" required>
+
+                <div class="btn-group">
+                    <a href="step-2.html" style="text-decoration: none;">
+                        <button class="next-btn" type="button">Next Step</button>
+                        
+                    </a>
+                </div>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>

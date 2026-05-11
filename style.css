@@ -1,0 +1,143 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: white;
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    font-family: sans-serif;
+}
+
+.container {
+    background-color: white;
+    width: 900px;
+    height: 560px;
+    border-radius: 15px;
+    display: flex;
+    padding: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+.sidebar {
+    width: 280px;
+    height: 100%;
+    background-color: blue;
+    border-radius: 10px;
+    padding: 35px 25px;
+    position: relative; 
+    overflow: hidden;   
+    color: white;
+    flex-shrink: 0;    
+}
+
+
+.wave-shape {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    top: -50px;
+    right: -30px;
+}
+
+.circle-shape {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: red; 
+    border-radius: 50%;
+    bottom: -20px;
+    left: -20px;
+}
+
+.red-wave {
+    position: absolute;
+    width: 140px;
+    height: 140px;
+    background: #6259ff;
+    border-radius: 50%;
+    bottom: -40px;
+    right: -20px;
+}
+
+
+.form-box {
+    flex-grow: 1;
+    padding: 40px 60px;
+}
+
+h1 { color: #022959; margin-top: 0; }
+p { color: #9699ab; margin-bottom: 30px; }
+
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    color: #022959;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #d6d9e6;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+
+.btn-group {
+    margin-top: auto;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.next-btn {
+    background-color: rgb(2, 2, 136);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+.step {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    position: relative;
+    z-index: 5;
+}
+
+.num {
+    width: 33px;
+    height: 33px;
+    border: 1px solid white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+}
+
+.num.active {
+    background-color: #bee2fd;
+    color: #022959;
+    border: none;
+}

@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #eff5ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.top-sidebar {
+    background-color: #483eff;
+    height: 180px;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    z-index: -1;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    padding-top: 35px;
+}
+
+.step-numbers {
+    display: flex;
+    gap: 15px;
+}
+
+.num {
+    width: 33px;
+    height: 33px;
+    border: 1px solid white;
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.num.active {
+    background-color: #bee2fd;
+    color: #022959;
+    border: none;
+}
+
+.form-card {
+    background: white;
+    width: 90%;
+    max-width: 450px;
+    margin-top: 100px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #022959;
+    font-size: 24px;
+    margin: 0 0 10px;
+}
+
+p {
+    color: #9699ab;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.addons-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.addon-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border: 1px solid #d6d9e6;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.addon-item.active {
+    border-color: #483eff;
+    background-color: #f8f9ff;
+}
+
+.addon-item input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-right: 15px;
+    accent-color: #483eff;
+}
+
+.addon-info {
+    flex-grow: 1;
+}
+
+.addon-info h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #022959;
+}
+
+.addon-info p {
+    margin: 0;
+    font-size: 13px;
+    color: #9699ab;
+}
+.next-btn {
+    background-color: rgb(2, 2, 136);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.price {
+    color: #483eff;
