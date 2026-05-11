@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: aliceblue;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-container {
+    background-color: white;
+    width: 900px;
+    height: 560px;
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+}
+
+.sidebar {
+    background-color: blue;
+    width: 275px;
+    height: 100%;
+    border-radius: 10px;
+    padding: 35px;
+    position: relative;
+    overflow: hidden;
+    color: white;
+}
+
+.step-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.num {
+    width: 33px;
+    height: 33px;
+    border: 1px solid white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.active .num {
+    background-color: lightblue;
+    color: darkblue;
+    border: none;
+}
+
+.step-info span {
+    font-size: 11px;
+    color: lightgrey;
+}
+
+.step-info p {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-card {
+    flex: 1;
+    padding: 40px 80px;
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    color: darkblue;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: grey;
+    margin-bottom: 35px;
+}
+
+.summary-box {
+    background-color: ghostwhite;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.plan-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.plan-details h3 {
+    color: darkblue;
+    font-size: 16px;
+}
+
+.plan-details a {
+    color: grey;
+    font-size: 14px;
+}
+
+.plan-price {
+    font-weight: bold;
+    color: darkblue;
+}
+
+hr {
+    margin: 20px 0;
+    border: 0.5px solid lightgrey;
+}
+
+.addon-line {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.addon-line span {
+    color: grey;
+}
+
+.addon-line p {
+    color: darkblue;
+}
+
+.total-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+}
+
+.total-line span {
+    color: grey;
+}
+
+.total-price {
+    color: blue;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.footer-btns {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.back-link {
+    color: grey;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.confirm-btn {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.shape {
+    position: absolute;
+    border-radius: 50%;
+}
+
+.circle-pink {
+    width: 120px;
+    height: 120px;
+    background-color: lightcoral;
+    bottom: -30px;
+    left: -20px;
+}
+
+.circle-orange {
+    width: 80px;
+    height: 80px;
+    background-color: orange;
+    bottom: 40px;
+    right: -20px;
+}
